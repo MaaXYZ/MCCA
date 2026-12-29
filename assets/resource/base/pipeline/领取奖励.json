@@ -197,12 +197,12 @@
     },
     "NoDailyTask": {
         "recognition": "TemplateMatch",
-        "template": "StartUp/NoDailyTask.png",
+        "template": "StartUp/HomeFlag1.png",
         "roi": [
-           684,
-            606,
-            80,
-            80
+            118,
+            357,
+            82,
+            317
         ],
         "next": [
             "BattlePass",

@@ -20,7 +20,103 @@
         "post_delay": 2000,
         "next": [
             "ActivityExploration_1",
-            "ActivityExploration"
+            "ActivityExploration",
+            "ActivityExploration_右滑1"
+        ]
+    },
+    "ActivityExploration_右滑1": {
+        "action": "Swipe",
+        "begin": [
+            1116,
+            376,
+            37,
+            47
+        ],
+        "end": [
+            650,
+            379,
+            49,
+            44
+        ],
+        "duration": 800,
+        "post_wait_freezes": {
+            "time": 1000,
+            "threshold": 0.95
+        },
+        "next": [
+            "ActivityExploration_1",
+            "ActivityExploration_右滑2"
+        ]
+    },
+    "ActivityExploration_右滑2": {
+        "action": "Swipe",
+        "begin": [
+            1116,
+            376,
+            37,
+            47
+        ],
+        "end": [
+            650,
+            379,
+            49,
+            44
+        ],
+        "duration": 800,
+        "post_wait_freezes": {
+            "time": 1000,
+            "threshold": 0.95
+        },
+        "next": [
+            "ActivityExploration_1",
+            "ActivityExploration_右滑3"
+        ]
+    },
+    "ActivityExploration_右滑3": {
+        "action": "Swipe",
+        "begin": [
+            1116,
+            376,
+            37,
+            47
+        ],
+        "end": [
+            650,
+            379,
+            49,
+            44
+        ],
+        "duration": 800,
+        "post_wait_freezes": {
+            "time": 1000,
+            "threshold": 0.95
+        },
+        "next": [
+            "ActivityExploration_1",
+            "ActivityExploration_右滑4"
+        ]
+    },
+    "ActivityExploration_右滑4": {
+        "action": "Swipe",
+        "begin": [
+            1116,
+            376,
+            37,
+            47
+        ],
+        "end": [
+            650,
+            379,
+            49,
+            44
+        ],
+        "duration": 800,
+        "post_wait_freezes": {
+            "time": 1000,
+            "threshold": 0.95
+        },
+        "next": [
+            "ActivityExploration_1"
         ]
     },
     "ActivityExploration_1": {
@@ -29,10 +125,10 @@
             "碎星虚影"
         ],
         "roi": [
-            450,
-            443,
-            302,
-            98
+            91,
+            173,
+            1139,
+            422
         ],
         "action": "Click",
         "post_delay": 3000,
@@ -162,13 +258,14 @@
         "is_sub": true,
         "recognition": "OCR",
         "expected": [
+            "使用",
             "开启"
         ],
         "roi": [
-            722,
+            680,
             405,
-            190,
-            94
+            232,
+            95
         ],
         "action": "Click",
         "post_delay": 2000

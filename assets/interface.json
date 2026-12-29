@@ -59,7 +59,10 @@
             ],
             "pipeline_override": {
                 "首页_出击": {
-                    "next": "模拟军演_入口"
+                    "next": [
+                        "模拟军演_入口",
+                        "首页_出击"
+                    ]
                 }
             }
         },
@@ -86,7 +89,10 @@
             "entry": "WeekInstance",
             "pipeline_override": {
                 "首页_出击": {
-                    "next": "ActivityExploration"
+                    "next": [
+                        "ActivityExploration",
+                        "首页_出击"
+                    ]
                 }
             },
             "option": [
@@ -985,7 +991,7 @@
                     "pipeline_override": {
                         "军演-战力判断刷新": {
                             "enabled": true,
-                            "expected": "^([5-9]\\d{3}|[1-9]\\d{4})$"
+                            "expected": "^([5-9]\\d{3}|[1-9]\\d{4,})$"
                         }
                     }
                 },
@@ -994,7 +1000,7 @@
                     "pipeline_override": {
                         "军演-战力判断刷新": {
                             "enabled": true,
-                            "expected": "^[1-9]\\d{4}$"
+                            "expected": "^[1-9]\\d{4,}$"
                         }
                     }
                 },
@@ -1003,7 +1009,7 @@
                     "pipeline_override": {
                         "军演-战力判断刷新": {
                             "enabled": true,
-                            "expected": "^([2-9]\\d{4})$"
+                            "expected": "^([2-9]\\d{4}|[1-9]\\d{5,})$"
                         }
                     }
                 },
@@ -1012,7 +1018,7 @@
                     "pipeline_override": {
                         "军演-战力判断刷新": {
                             "enabled": true,
-                            "expected": "^([3-9]\\d{4})$"
+                            "expected": "^([3-9]\\d{4}|[1-9]\\d{5,})$"
                         }
                     }
                 }
@@ -1178,7 +1184,7 @@
                     "name": "5000",
                     "pipeline_override": {
                         "模拟军演_刷新对手": {
-                            "expected": "^([5-9]\\d{3}|[1-9]\\d{4})$"
+                            "expected": "^([5-9]\\d{3}|[1-9]\\d{4,})$"
                         }
                     }
                 },
@@ -1186,7 +1192,7 @@
                     "name": "10000",
                     "pipeline_override": {
                         "模拟军演_刷新对手": {
-                            "expected": "^[1-9]\\d{4}$"
+                            "expected": "^[1-9]\\d{4,}$"
                         }
                     }
                 },
@@ -1194,7 +1200,7 @@
                     "name": "20000",
                     "pipeline_override": {
                         "模拟军演_刷新对手": {
-                            "expected": "^([2-9]\\d{4})$"
+                            "expected": "^([2-9]\\d{4}|[1-9]\\d{5,})$"
                         }
                     }
                 },
@@ -1202,7 +1208,7 @@
                     "name": "30000",
                     "pipeline_override": {
                         "模拟军演_刷新对手": {
-                            "expected": "^([3-9]\\d{4})$"
+                            "expected": "^([3-9]\\d{4}|[1-9]\\d{5,})$"
                         }
                     }
                 }
