@@ -284,12 +284,15 @@
     },
     "开启加成": {
         "recognition": "OCR",
-        "expected": "开启",
+        "expected": [
+            "使用",
+            "开启"
+        ],
         "roi": [
-            761,
-            416,
-            83,
-            66
+            680,
+            415,
+            180,
+            80
         ],
         "action": "Click",
         "pre_wait_freezes": {
